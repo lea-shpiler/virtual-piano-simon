@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/form.css">
+    <link rel="stylesheet" href="../html/game.html">
+    <title>טופס הרשמה</title>
+</head>
+<body >
+   
+    <div class="grad"></div>
+<div class="cubes"></div>
+
+
+<div id="signUpElement">
+ 
+<form >
+  
+  <span class="mikrofon"  onclick="playmusic()">🔇</span>
+
+  <h2 class="colorgreen"> Sign up</h2>
+ <div class="allInput">
+
+      <input  type="text"id="pName" placeholder="Your name">
+      <input type="email" id="pEmail" name="userEmail" placeholder="Your email"></input>
+      <input id="pPassword" type="password" class="inputtext" placeholder="Your Password" />
+    </div>
+      <div class="eyeicon">
+       
+  </div>
+  <p id="loginLink" onclick="signUpIn()">Sign In</p>
+  <button id="startPlaying" onclick="loginUser()"  >start</button>
+  <button id="sighnup" onclick="nextPage()" >signup</button>
+</form>
+</div>
+
+
+<!-- <div id="logInElement">
+<form id="saylogIn"  onsubmit="return false;">
+  <a href="./form.html"><i class="fa-solid fa-xmark" id="close"></i></a>
+  <h2 class="colorgreen">Sign in</h2>
+  <div class="inputdiv">
+    <div>
+      <input  type="text" placeholder="Your name">
+   
+    </div>
+    <div class="emailcont">
+      <input onkeypress="press()" type="password" class="inputtext" placeholder="Your Password" />
+      <div class="eyeicon">
+        <ion-icon id="eyeoff" name="eye-off-outline"></ion-icon>
+        <ion-icon id="eyeon" name="eye-outline"></ion-icon>
+      </div>
+    </div>
+  </div>
+    <a id="signUpLink" >Sign up</a>
+  <button id="startMyPlaying" onsubmit="return false;">start</button>
+</form>
+</div> -->
+<script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+<script src="../js/form.js"></script>
+</body>
+</html>

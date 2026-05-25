@@ -1,0 +1,323 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poetsen+One&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  min-height: 100vh;
+  font-family: "Poetsen One", sans-serif!important;
+  background:  rgb(0, 0, 0);
+}
+
+.img{
+  width: 5%;
+  height: 7vh;
+ 
+}
+.img:hover{
+  transform: scale(1.1);
+}
+
+.img1{
+  width: 7%;
+  height: 7vh;
+ 
+}
+.img1:hover{
+  transform: scale(1.1);
+}
+
+span img{
+  position: absolute;
+  right:0;
+  width: 5%;
+ margin-top: -3%;
+
+}
+
+
+.container {
+  width: 1100px;
+  border-radius: 15px;
+  /* margin-top: 1rem; */
+  box-shadow: 5px 5px 10px 2px rgb(43, 42, 42);
+}
+
+.intro {
+  background: -webkit-linear-gradient(to right, #92FE9D, #00C9FF);
+  background: linear-gradient(to right, #92FE9D, #00C9FF);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-size: 3rem;
+  padding: 70px;
+  margin-bottom: 2rem;
+  
+}
+
+.piano-keys-list {
+  display: flex;
+  list-style: none;
+  justify-content: center;
+}
+
+.piano-keys-list li {
+  cursor: pointer;
+}
+
+.white {
+  width: 100px;  /* הגדלת הרוחב */
+  height: 330px;  /* הגדלת הגובה */
+  border: 2px solid black;
+  background-color: white;
+  border-radius: 10px;
+  position: relative;
+  box-shadow: 5px 5px 10px black;
+}
+
+.black {
+  width: 60px;  /* הגדלת הרוחב */
+  height: 200px;  /* הגדלת הגובה */
+  background-color: black;
+  border-radius: 7px;
+  margin: 0 -30px;  /* התאמת המרווח */
+  z-index: 2;
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+.white:hover {
+  box-shadow: inset -1px -1px 5px 2px black;
+  transition: all 2s;
+}
+
+.footer {
+  margin-top: 7rem;
+  color: white;
+  font-size: 3vb;
+}
+
+
+
+/* קלידים */
+.keyColor {
+  background: #00C9FF;
+  background: -webkit-linear-gradient(to bottom, #92FE9D, #00C9FF);
+  background: linear-gradient(to bottom, #92FE9D, #00C9FF);
+  box-shadow: 0 0px 50px aqua;
+}
+/* הודעת פסילה */
+.swal2-title {
+  color: #ff6347;
+  font-size: 48px;
+}
+
+.swal2-content {
+  color: #333;
+}
+
+#gameOverElement,
+#goOutElement {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    background-color: #02020259;
+    width: 100vw;
+    height: 100vh;
+    justify-content: center;
+    align-content: center;
+}
+
+#sayGameOver,
+#askGoOut {
+    border: rgb(31, 139, 128) solid 5px;
+    background: #00C9FF;
+    background: -webkit-linear-gradient(to bottom, #92FE9D, #00C9FF);
+    background: linear-gradient(to bottom, #92FE9D, #00C9FF);
+    box-shadow: 0 0px 50px aqua;
+    width: fit-content;
+    height: 500px;
+    padding: 2%;
+    margin: 3vh auto;
+    text-align: center;
+    border-radius: 5%;
+    box-shadow: 1px 7px 10px 1px rgba(0, 0, 0, 0.514), 1px 4px 15px 1px rgba(0, 0, 0, 0.61);
+}
+
+#sayGameOver img {
+    height: 30vh;
+    border-radius: 5%;
+}
+
+#sayGameOver p {
+    font-size: 1.8em;
+}
+
+#button{
+  display: flex;
+}
+#sayGameOver button,
+#askGoOut button {
+  
+    margin: auto 10%;
+    padding: 2% 3%; 
+margin-top: 3%;
+    font-family: 'Varela Round', sans-serif;
+    display: inline-block;
+    font-size: 1em;
+    font-weight: 600;
+    border: solid 1px #92FE9D;
+    color: rgb(247, 247, 247);
+    border-radius: 30px;
+    background-color: #92FE9D;
+    box-shadow: 3px 3px 30px  aqua;
+   
+}
+
+
+
+#hearts{
+  width: 10%;
+  display: flex;
+  justify-content:space-around;
+  font-size: 2rem;
+}
+nav{
+display: flex;
+align-items: center !important;
+justify-content: space-around;
+ width: 100%;
+height: 10vh;
+margin-top: -3.5%;
+box-shadow: 3px 3px 30px  aqua;
+}
+
+#homePage {
+  margin-right: 3.8em;
+  font-size: 2em;
+  color: rgb(255, 0, 0);
+}
+
+/* הוראות משחק */
+.pageOfInstructions {
+  position: absolute;
+  height: 700px;
+  width: 60%;
+  font-weight: bold;
+  border-radius: 5%;
+  background-color: rgba(255, 255, 255, 0.9);
+  z-index: 15;
+  display: none;
+  
+  font-size: 1.4rem;
+  box-shadow: 0 0.6rem 4rem rgb(105, 104, 104);
+  box-shadow: 3px 3px 30px  aqua;
+
+  
+}
+video{
+  width: 80%;
+  height: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom :8%;
+  margin-top: 5%;
+}
+
+.instructions{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.return{
+  width: 6%;
+  height: auto;
+
+}
+.return:hover{
+  transform: scale(1.1);
+}
+.pInstructions{
+  color:  red;
+  font-size: 3rem;
+  margin-top: 2%;
+  
+}
+.pInstructions:hover{
+  transform: scale(1.1);
+}
+
+
+/* ניצחון */
+#win{
+  background-image: url(../images/קונפטי\ \(2\).gif);
+}
+.winerH{
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  margin-top: 3%;
+  color:  red;
+}
+h1{
+  font-size: 5rem;
+}
+.buttonWine{
+  margin: auto 10%;
+  padding: 2% 3%; 
+
+  font-family: 'Varela Round', sans-serif;
+  display: inline-block;
+width: 20%;
+  font-size: 1em;
+  font-weight: 600;
+  border: solid 1px red;
+  color: rgb(247, 247, 247);
+  border-radius: 30px;
+  /* box-shadow: 1px 1px 30px #92FE9D; */
+  background-color:rgba(255, 0, 0, 0.485);
+}
+#buttongame{
+  position: absolute;
+  bottom:  0;
+  margin-bottom: 5%;
+   width: 50%;
+   right:  15%;
+}
+#buttongame:hover {
+ 
+    background: #00C9FF;
+    background: -webkit-linear-gradient(to bottom, #92FE9D, #00C9FF);
+    background: linear-gradient(to bottom, #92FE9D, #00C9FF);
+  transform: scale(1.1);
+  box-shadow: 3px 3px 30px  aqua;
+    
+}
+.buttonWine:hover {
+ 
+    background: #00C9FF;
+    background: -webkit-linear-gradient(to bottom, #92FE9D, #00C9FF);
+    background: linear-gradient(to bottom, #92FE9D, #00C9FF);
+  transform: scale(1.1);
+  box-shadow: 3px 3px 30px  aqua;
+    
+}
+#pWin{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  color:  #000000a2;
+  
+  
+}

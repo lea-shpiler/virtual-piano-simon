@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PianoGame</title>
+    <link rel="stylesheet" href="../css/game.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+<!-- Include Animate.css library -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+</head>
+<body>
+  <span onclick="openHome()" style="display: none;"><img src="../images/חזור.png" ></span>
+  <nav>
+    <div id="hearts">
+      <p class="heart">❤️</p>
+      <p class="heart">❤️</p>
+      <p class="heart">❤️</p>
+    </div>
+ 
+
+
+    <img class="img" onclick="openScore()" src="../images/מדליה.png" >
+     <img class="img" onclick="Instructions()"src="../images/הוראות משחק.png" >
+     <img class="img1" onclick="openHome()" src="../images/עמוד ראשי.png">
+  
+   
+</nav>
+ 
+
+
+<div class="pageOfInstructions">
+  <div class="instructions">
+  <p class="pInstructions">game instructions</p>
+  <video src="../images/פסנתר_0.mp4" autoplay loop muted></video>
+  <img onclick="startagain()" class="return" src="../images/חזור.png"></div>
+</div>
+</div>
+
+<div class="pageOfInstructions" id="win">
+  
+  <div class="winerH">
+    <img src="../images/ילד מאושר.gif">
+    
+    <h1>you_win</h1>
+    <img src="../images/ילד מאושר.gif">
+  </div>
+  <p id="pWin"></p>
+  <div  class="winerH">
+    <button  class="buttonWine" onclick="openScore()">שיאים</button>
+    <button class="buttonWine" onclick="openHome()">דף הבית</button>
+   
+  </div>
+  
+  <button  class="buttonWine" id="buttongame" onclick="startagain()">משחק נוסף</button>
+  
+</div>
+  
+    <div class="intro">
+        <p>Click on Key to Play </p>
+      </div>
+    
+      <div class="container">
+    
+        <div class="piano-container">
+          <ul class="piano-keys-list" >
+    
+           
+        </div>
+      </div>
+    
+      <div class="footer">lali & yael </div>
+      <script src="../js/game.js"></script>
+      <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+</body>
+</html>
+
